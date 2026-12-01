@@ -342,6 +342,23 @@
             <step id="upload"/>
             <step id="license"/>
         </submission-process>
+        <!-- UNB Scholar: Edit item (FULL mode) for untyped items in studentDeposit collections.
+             Same steps as studentDeposit, without the collection and license steps. -->
+        <submission-process name="studentDeposit-edit">
+            <step id="itemStep"/>
+            <step id="studentDepositStep"/>
+            <step id="degreeInfoStep"/>
+            <step id="localCustomStep"/>
+            <step id="upload"/>
+        </submission-process>
+        <!-- UNB Scholar: Edit item (FULL mode) for untyped items in FacultyAndStaffDeposit collections.
+             Same steps as FacultyAndStaffDeposit, without the collection and license steps. -->
+        <submission-process name="FacultyAndStaffDeposit-edit">
+            <step id="openairePublicationPageoneForm"/>
+            <step id="openairePublicationPagetwoForm"/>
+            <step id="localCustomStep"/>
+            <step id="upload"/>
+        </submission-process>
 
         <!--This "traditional" process defines the DEFAULT item submission process -->
         <submission-process name="traditional">
